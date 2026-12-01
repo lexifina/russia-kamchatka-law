@@ -1,11 +1,14 @@
 # Kamchatka Krai: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 13 versions, from 2026-02-03 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region41>
+Законы 2026 · 14 versions, from 2026-02-03 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region41>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Закон № 1 | [1.md](1.md) | 1 | 2026-10-01 |
 | Закон № 2 | [2.md](2.md) | 1 | 2026-11-27 |
+| Закон № 3 | [3.md](3.md) | 1 | 2026-11-30 |
+| Закон № 4 | [4.md](4.md) | 1 | 2026-11-30 |
+| Закон № 5 | [5.md](5.md) | 1 | 2026-11-30 |
 | Закон № 555 | [555.md](555.md) | 0 |  |
 | Закон № 556 | [556.md](556.md) | 0 |  |
 | Закон № 557 | [557.md](557.md) | 0 |  |
@@ -51,6 +54,7 @@
 | Закон № 597 | [597.md](597.md) | 1 | 2026-05-28 |
 | Закон № 598 | [598.md](598.md) | 1 | 2026-05-28 |
 | Закон № 599 | [599.md](599.md) | 1 | 2026-05-28 |
+| Закон № 6 | [6.md](6.md) | 1 | 2026-11-30 |
 | Закон № 600 | [600.md](600.md) | 1 | 2026-05-28 |
 | Закон № 601 | [601.md](601.md) | 1 | 2026-05-28 |
 | Закон № 602 | [602.md](602.md) | 1 | 2026-05-28 |

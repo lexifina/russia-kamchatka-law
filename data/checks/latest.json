@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:30:39Z",
+ "generated": "2026-12-02T06:14:37Z",
  "latest": {
   "pravo-kamchatka|russia/kamchatka/acts": {
    "attempt": 1,
@@ -13,34 +13,25 @@
    },
    "census": {
     "checked": 1627,
-    "current": 1623,
+    "current": 1627,
     "gone": 0,
-    "held": 1623,
-    "newest_in_repo": "2026-11-27",
-    "pending": 4,
-    "repo": 1623,
+    "held": 1627,
+    "newest_in_repo": "2026-11-30",
+    "pending": 0,
+    "repo": 1627,
     "source_in_scope": 1627
    },
-   "check_id": "ru-pravo-kamchatka-20261201T053023Z",
-   "commits": {
-    "count": 2,
-    "from": "25193812c84162bc5ced6ff980f1bb67c20a2c4d",
-    "to": "be363191203791d1ba77b410ceb0809b510777af"
-   },
+   "check_id": "ru-pravo-kamchatka-20261202T053024Z",
+   "commits": null,
    "corpus": "russia/kamchatka/acts",
    "error": null,
-   "finished": "2026-12-01T05:31:20Z",
+   "finished": "2026-12-02T05:31:13Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region41: 1627 law-type documents listed (every page read); 1623 held here; 4 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region41: 1627 law-type documents listed (every page read); 1627 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "4100202611300001",
-     "4100202611300002",
-     "4100202611300003",
-     "4100202611300004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -48,31 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "4100202611300001",
-     "4100202611300002",
-     "4100202611300003",
-     "4100202611300004"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1627 law-type documents in block region41; newest published 2026-11-30",
    "source": "pravo-kamchatka",
-   "started": "2026-12-01T05:30:23Z",
+   "started": "2026-12-02T05:30:24Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261201-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,

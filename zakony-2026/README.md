@@ -1,10 +1,13 @@
 # Kamchatka Krai: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 14 versions, from 2026-02-03 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region41>
+Законы 2026 · 15 versions, from 2026-02-03 (latest in force: 2026-12-08) · <http://publication.pravo.gov.ru/documents/block/region41>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Закон № 1 | [1.md](1.md) | 1 | 2026-10-01 |
+| Закон № 10 | [10.md](10.md) | 1 | 2026-12-08 |
+| Закон № 11 | [11.md](11.md) | 1 | 2026-12-08 |
+| Закон № 12 | [12.md](12.md) | 1 | 2026-12-08 |
 | Закон № 2 | [2.md](2.md) | 1 | 2026-11-27 |
 | Закон № 3 | [3.md](3.md) | 1 | 2026-11-30 |
 | Закон № 4 | [4.md](4.md) | 1 | 2026-11-30 |
@@ -102,3 +105,6 @@
 | Закон № 644 | [644.md](644.md) | 1 | 2026-09-27 |
 | Закон № 645 | [645.md](645.md) | 1 | 2026-09-27 |
 | Закон № 646 | [646.md](646.md) | 1 | 2026-09-27 |
+| Закон № 7 | [7.md](7.md) | 1 | 2026-12-08 |
+| Закон № 8 | [8.md](8.md) | 1 | 2026-12-08 |
+| Закон № 9 | [9.md](9.md) | 1 | 2026-12-08 |

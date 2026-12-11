@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kamchatka Krai only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:17 UTC, Kamchatka Krai: Official Internet Portal of Legal Information (region41): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:04 UTC, Kamchatka Krai: Official Internet Portal of Legal Information (region41): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Kamchatka Krai: Official Internet Portal of Legal Information (region41)](http://publication.pravo.gov.ru/documents/block/region41) | `zakony-<year>/` | daily | 2026-12-10 00:17 UTC | no change | watched |
+| [Kamchatka Krai: Official Internet Portal of Legal Information (region41)](http://publication.pravo.gov.ru/documents/block/region41) | `zakony-<year>/` | daily | 2026-12-10 00:17 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:04](checks/2026-12.md#ru-pravo-kamchatka-20261211t150441z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:04](checks/2026-12.md#ru-pravo-kamchatka-20261211t140442z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:05](checks/2026-12.md#ru-pravo-kamchatka-20261211t130501z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:04](checks/2026-12.md#ru-pravo-kamchatka-20261211t120450z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:19](checks/2026-12.md#ru-pravo-kamchatka-20261211t111938z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:04](checks/2026-12.md#ru-pravo-kamchatka-20261211t100443z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:04](checks/2026-12.md#ru-pravo-kamchatka-20261211t090446z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:12](checks/2026-12.md#ru-pravo-kamchatka-20261211t051220z) | pravo-kamchatka | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:16](checks/2026-12.md#ru-pravo-kamchatka-20261210t001624z) | pravo-kamchatka | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:24](checks/2026-12.md#ru-pravo-kamchatka-20261209t152415z) | pravo-kamchatka | 12 | 6 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-kamchatka-law/compare/341811563cd2...cb70bdf59704) |
 | [2026-12-08 05:33](checks/2026-12.md#ru-pravo-kamchatka-20261208t053333z) | pravo-kamchatka | 12 | 0 | 0 | 0 | 0 (0) | no change | — |

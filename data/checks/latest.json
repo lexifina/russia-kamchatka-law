@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:08:56Z",
+ "generated": "2026-12-20T16:52:36Z",
  "latest": {
   "pravo-kamchatka|russia/kamchatka/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kamchatka-20261219T150451Z",
+   "check_id": "ru-pravo-kamchatka-20261220T164901Z",
    "commits": null,
    "corpus": "russia/kamchatka/acts",
    "error": "RuntimeError: russia-kamchatka-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:04:54Z",
+   "finished": "2026-12-20T16:49:03Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kamchatka",
-   "started": "2026-12-19T15:04:51Z",
+   "started": "2026-12-20T16:49:01Z",
    "unexplained": 0,
    "verify": null
   }
